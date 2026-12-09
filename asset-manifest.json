@@ -1,14 +1,14 @@
 {
   "files": {
     "main.css": "/movie/static/css/main.168c2966.css",
-    "main.js": "/movie/static/js/main.2ccfaec4.js",
+    "main.js": "/movie/static/js/main.484933bd.js",
     "static/media/logo-YTS.svg": "/movie/static/media/logo-YTS.c39b79206dab4aa1f394c0385c969245.svg",
     "index.html": "/movie/index.html",
     "main.168c2966.css.map": "/movie/static/css/main.168c2966.css.map",
-    "main.2ccfaec4.js.map": "/movie/static/js/main.2ccfaec4.js.map"
+    "main.484933bd.js.map": "/movie/static/js/main.484933bd.js.map"
   },
   "entrypoints": [
     "static/css/main.168c2966.css",
-    "static/js/main.2ccfaec4.js"
+    "static/js/main.484933bd.js"
   ]
 }
